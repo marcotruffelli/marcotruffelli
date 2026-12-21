@@ -2,46 +2,44 @@
 
 # Marco Truffelli
 
-**Computer Science Student · Building things that matter, one commit at a time.**
+**Computer Science Student · University of Parma**
 
 </div>
 
 ---
 
-## Who I Am
+## About
 
-I'm Marco, a Computer Science student at the *University of Parma*, after finishing high school (IT & Telecommunications) at *Istituto Blaise Pascal, Reggio Emilia*.
+I'm a Computer Science student at the *University of Parma*, with a high school diploma in IT & Telecommunications from *Istituto Blaise Pascal* (Reggio Emilia).
 
-I'm passionate about building software that solves real problems, not just school projects.
+I focus on backend logic, mobile development, and building tools I actually use day to day. Getting into tech also has a personal side for me: my father worked in this field without getting the chance to finish his path, so carrying that forward is a constant motivation.
 
-My journey in tech is also personal: my father started working in this field but never had the chance to complete his path. Continuing it is part of what motivates me every day.
-
-Outside of coding, I stay active with gym training, running, and mountain biking, and I enjoy music and time with friends — balance is what keeps me consistent.
+Outside of coding, I spend my time lifting, running, and mountain biking.
 
 ---
 
-## Current Focus
+## Projects
 
-- Building **VisionAID**, an AI object-recognition system — still a work in progress
-- Improving backend architecture, scalability & APIs
-- Exploring AI integration in real-world applications
-- Starting my Computer Science degree with a strong practical background
+### Active (Private)
 
----
+**IronLog**  
+A custom gym tracking app built around *Reps in Reserve (RIR)* training. It manages rest timers, logs every single rep and set, and generates progress charts over time.  
+`Private repository`
 
-## What I Bring
+**RunLab**  
+A running analytics platform that pulls activity data directly from the Garmin API to break down and analyze individual runs.  
+`Private repository`
 
-- Problem-solving mindset over syntax memorization
-- Strong focus on backend logic and system design
-- Experience in mobile + web development
-- Teamwork built through school and project work
-- Constant drive to improve and ship real projects
+### Past
+
+**[VisionAID](https://github.com/Waide17/VisionAID)**  
+An AI-powered object recognition system developed with a focus on real-world application and backend architecture.
 
 ---
 
 ## Tech Stack
 
-### Languages
+**Languages**  
 ![Python](https://img.shields.io/badge/python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat-square&logo=javascript&logoColor=%23F7DF1E)
 ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=flat-square&logo=kotlin&logoColor=white)
@@ -52,13 +50,13 @@ Outside of coding, I stay active with gym training, running, and mountain biking
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat-square&logo=css3&logoColor=white)
 
-### Frameworks & Tools
+**Frameworks & Libraries**  
 ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=flat-square&logo=Flutter&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=flat-square&logo=TensorFlow&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=flat-square&logo=bootstrap&logoColor=white)
 ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=flat-square&logo=WordPress&logoColor=white)
 
-### Infrastructure & Tools
+**Database, Tools & Infrastructure**  
 ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat-square&logo=mysql&logoColor=white)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat-square&logo=github&logoColor=white)
@@ -68,23 +66,12 @@ Outside of coding, I stay active with gym training, running, and mountain biking
 
 ---
 
-## GitHub Stats
+## GitHub Activity
 
 <p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=marcotruffelli&theme=tokyonight&show_icons=true&hide_border=true" width="48%"/>
-
+  <img src="https://github-readme-stats.vercel.app/api?username=marcotruffelli&theme=tokyonight&show_icons=true&hide_border=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=marcotruffelli&theme=tokyonight&layout=compact&hide_border=true" height="165"/>
 </p>
-
-<p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=marcotruffelli&theme=tokyonight&layout=compact&hide_border=true" width="48%"/>
-
-</p>
-
----
-
-## Activity Graph
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=marcotruffelli&theme=tokyo-night&hide_border=true" />
@@ -92,37 +79,7 @@ Outside of coding, I stay active with gym training, running, and mountain biking
 
 ---
 
-## Contribution Snake
+## Contact
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/marcotruffelli/marcotruffelli/output/snake-dark.svg" />
-    <img alt="github-snake" src="https://raw.githubusercontent.com/marcotruffelli/marcotruffelli/output/snake.svg" />
-  </picture>
-</p>
-
----
-
-## Featured Project
-
-**[VisionAID](https://github.com/Waide17/VisionAID)**
-AI-powered object recognition system, built with a focus on real-world impact and backend scalability.
-
-> Still a work in progress — currently improving backend architecture, APIs, and AI integration.
-
----
-
-## Connect
-
-- GitHub: [@marcotruffelli](https://github.com/marcotruffelli)
-- Email: marcotruffelli07@gmail.com
-
----
-
-<div align="center">
-
-[![](https://visitcount.itsvg.in/api?id=marcotruffelli&icon=0&color=0)](https://visitcount.itsvg.in)
-
-*"The best way to predict the future is to build it."*
-
-</div>
+- **GitHub:** [@marcotruffelli](https://github.com/marcotruffelli)
+- **Email:** marcotruffelli07@gmail.com
