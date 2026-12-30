@@ -20,14 +20,16 @@ Outside of coding, I spend my time lifting, running, and mountain biking.
 
 ## Projects
 
+### Active (Public)
+
+**[StrideMetry](https://github.com/marcotruffelli/StrideMetry)**  
+A free, self-hosted PWA for Garmin Connect runners. Features recovery estimates, net pace & cardiac drift analysis, lap comparisons, race predictions, and EN/IT support — built with no-build ES modules, Supabase (Auth, RLS, Vault), and Vercel.  
+`Apache 2.0` · `Open Source`
+
 ### Active (Private)
 
 **IronLog**  
 A custom gym tracking app built around *Reps in Reserve (RIR)* training. It manages rest timers, logs every single rep and set, and generates progress charts over time.  
-`Private repository`
-
-**RunLab**  
-A running analytics platform that pulls activity data directly from the Garmin API to break down and analyze individual runs.  
 `Private repository`
 
 ### Past
@@ -42,8 +44,6 @@ An AI-powered object recognition system developed with a focus on real-world app
 **Languages**  
 ![Python](https://img.shields.io/badge/python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat-square&logo=javascript&logoColor=%23F7DF1E)
-![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=flat-square&logo=kotlin&logoColor=white)
-![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=flat-square&logo=dart&logoColor=white)
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white)
 ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=flat-square&logo=php&logoColor=white)
 ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat-square&logo=c%2B%2B&logoColor=white)
@@ -52,13 +52,13 @@ An AI-powered object recognition system developed with a focus on real-world app
 
 **Frameworks & Libraries**  
 ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=flat-square&logo=Flutter&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=flat-square&logo=TensorFlow&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=flat-square&logo=bootstrap&logoColor=white)
 ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=flat-square&logo=WordPress&logoColor=white)
 
 **Database, Tools & Infrastructure**  
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-%23000000.svg?style=flat-square&logo=vercel&logoColor=white)
 ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat-square&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat-square&logo=github&logoColor=white)
 ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=flat-square&logo=figma&logoColor=white)
 ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=flat-square&logo=Arduino&logoColor=white)
