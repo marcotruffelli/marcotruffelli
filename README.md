@@ -69,8 +69,8 @@ An AI-powered object recognition system developed with a focus on real-world app
 ## GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=marcotruffelli&theme=tokyonight&show_icons=true&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=marcotruffelli&theme=tokyonight&layout=compact&hide_border=true" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=marcotruffelli&theme=tokyonight" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=marcotruffelli&theme=tokyonight" height="165" />
 </p>
 
 <p align="center">
