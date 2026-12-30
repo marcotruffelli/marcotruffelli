@@ -74,10 +74,6 @@ An AI-powered object recognition system developed with a focus on real-world app
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=marcotruffelli&theme=tokyo-night&hide_border=true" />
-</p>
-
-<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/marcotruffelli/marcotruffelli/output/snake-dark.svg" />
     <img alt="github-snake" src="https://raw.githubusercontent.com/marcotruffelli/marcotruffelli/output/snake.svg" />
